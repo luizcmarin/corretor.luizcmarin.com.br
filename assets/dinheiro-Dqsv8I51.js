@@ -1,0 +1,1 @@
+function e(e){let t=e.trim().replace(/[^\d,.-]/g,``);if(t===``)return 0;let n=Math.max(t.lastIndexOf(`,`),t.lastIndexOf(`.`)),r=(n===-1?t:t.slice(0,n)).replace(/[,.]/g,``),i=n===-1?``:t.slice(n+1),a=Number(`${r}.${i===``?`0`:i}`);return Number.isFinite(a)?Math.max(0,Math.round(a*100)):0}export{e as t};

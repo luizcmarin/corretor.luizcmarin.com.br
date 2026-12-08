@@ -1,0 +1,1 @@
+import{A as e,at as t,m as n,ot as r}from"./index-BzhAS1Z3.js";function i(t){return r(e.acoes,t)}function a(r){return t(e.acoes,{...r,avisar:n})}export{a as n,i as t};
