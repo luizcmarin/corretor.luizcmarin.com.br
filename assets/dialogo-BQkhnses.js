@@ -1,0 +1,1 @@
+import"./dialogo-QygtR8ZD.js";import{ct as e,h as t,j as n,ot as r}from"./index-DMS_dTZa.js";function i(t){return e(n.acoes,t)}function a(e){return r(n.acoes,{...e,avisar:t})}export{a as n,i as t};
